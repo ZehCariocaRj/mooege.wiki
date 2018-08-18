@@ -13,6 +13,6 @@
 * [Game Commands](https://github.com/ZehCariocaRj/mooege/wiki/All-Commands)
 
 **Other:**
-* [Diablo3.exe/.app params](https://github.com/Sh4d0v/mooege/wiki/Diablo-3.exe-.app-Params)
+* [Diablo3.exe/.app params](https://github.com/ZehCariocaRj/mooege/wiki/Diablo-3.exe-.app-Params)
 * [List of Patches](https://github.com/Sh4d0v/mooege/wiki/List-of-Patches)
 * [#discord](https://discord.gg/ES7G8VV)
