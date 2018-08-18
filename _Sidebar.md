@@ -1,0 +1,18 @@
+## **Mooege Menu:**
+
+**Definitions:**
+* [*SNO DATABASE*](https://github.com/Sh4d0v/mooege/wiki/SNO-DATABASE)
+* [TP Worlds](https://github.com/Sh4d0v/mooege/wiki/TP-world-ID'S)
+* [Monsters](https://github.com/Sh4d0v/mooege/wiki/Monster-Spawn-List---bugged)
+* [Class Skills](https://github.com/Sh4d0v/mooege/wiki/Class-Skill-IDs)
+* [Conversations](https://github.com/Sh4d0v/mooege/wiki/Conversation-List)
+* [Effects](https://github.com/Sh4d0v/mooege/wiki/Effects)
+* [Powers](https://github.com/Sh4d0v/mooege/wiki/Powers)
+
+**GM:**
+* [Game Commands](https://github.com/Sh4d0v/mooege/wiki/All-Commands)
+
+**Other:**
+* [Diablo3.exe/.app params](https://github.com/Sh4d0v/mooege/wiki/Diablo-3.exe-.app-Params)
+* [List of Patches](https://github.com/Sh4d0v/mooege/wiki/List-of-Patches)
+* [#discord](https://discord.gg/ES7G8VV)
