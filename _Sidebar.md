@@ -2,7 +2,7 @@
 
 **Definitions:**
 * [*SNO DATABASE*](https://github.com/ZehCariocaRj/mooege/wiki/SNO-DATABASE)
-* [TP Worlds](https://github.com/Sh4d0v/mooege/wiki/TP-world-ID'S)
+* [TP Worlds](https://github.com/ZehCariocaRj/mooege/wiki/TP-world-ID'S)
 * [Monsters](https://github.com/Sh4d0v/mooege/wiki/Monster-Spawn-List---bugged)
 * [Class Skills](https://github.com/ZehCariocaRj/mooege/wiki/Class-Skill-IDs)
 * [Conversations](https://github.com/Sh4d0v/mooege/wiki/Conversation-List)
