@@ -7,7 +7,7 @@
 * [Class Skills](https://github.com/ZehCariocaRj/mooege/wiki/Class-Skill-IDs)
 * [Conversations](https://github.com/ZehCariocaRj/mooege/wiki/Conversation-List)
 * [Effects](https://github.com/ZehCariocaRj/mooege/wiki/Effects)
-* [Powers](https://github.com/Sh4d0v/mooege/wiki/Powers)
+* [Powers](https://github.com/ZehCariocaRj/mooege/wiki/Powers)
 
 **GM:**
 * [Game Commands](https://github.com/Sh4d0v/mooege/wiki/All-Commands)
