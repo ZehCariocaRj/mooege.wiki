@@ -6,7 +6,7 @@
 * [Monsters](https://github.com/ZehCariocaRj/mooege/wiki/Monster-Spawn-List-bugged)
 * [Class Skills](https://github.com/ZehCariocaRj/mooege/wiki/Class-Skill-IDs)
 * [Conversations](https://github.com/ZehCariocaRj/mooege/wiki/Conversation-List)
-* [Effects](https://github.com/Sh4d0v/mooege/wiki/Effects)
+* [Effects](https://github.com/ZehCariocaRj/mooege/wiki/Effects)
 * [Powers](https://github.com/Sh4d0v/mooege/wiki/Powers)
 
 **GM:**
