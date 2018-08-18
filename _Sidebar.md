@@ -10,7 +10,7 @@
 * [Powers](https://github.com/ZehCariocaRj/mooege/wiki/Powers)
 
 **GM:**
-* [Game Commands](https://github.com/Sh4d0v/mooege/wiki/All-Commands)
+* [Game Commands](https://github.com/ZehCariocaRj/mooege/wiki/All-Commands)
 
 **Other:**
 * [Diablo3.exe/.app params](https://github.com/Sh4d0v/mooege/wiki/Diablo-3.exe-.app-Params)
