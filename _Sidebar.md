@@ -4,7 +4,7 @@
 * [*SNO DATABASE*](https://github.com/Sh4d0v/mooege/wiki/SNO-DATABASE)
 * [TP Worlds](https://github.com/Sh4d0v/mooege/wiki/TP-world-ID'S)
 * [Monsters](https://github.com/Sh4d0v/mooege/wiki/Monster-Spawn-List---bugged)
-* [Class Skills](https://github.com/Sh4d0v/mooege/wiki/Class-Skill-IDs)
+* [Class Skills]https://github.com/ZehCariocaRj/mooege/wiki/Class-Skill-IDs)
 * [Conversations](https://github.com/Sh4d0v/mooege/wiki/Conversation-List)
 * [Effects](https://github.com/Sh4d0v/mooege/wiki/Effects)
 * [Powers](https://github.com/Sh4d0v/mooege/wiki/Powers)
